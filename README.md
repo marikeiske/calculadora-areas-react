@@ -1,3 +1,11 @@
+# Geometry Area Calculator
+
+React educational calculator for triangle, rectangle and square areas. The interface selects a shape, accepts dimensions, displays formulas and calculates area with basic error feedback.
+
+Install dependencies using npm and inspect package scripts to launch locally. Validate each dimension independently: the current result-based positivity check can accept some negative inputs. Add tests for missing, negative and non-finite values.
+
+## Previous documentation
+
 # Calculadora de Áreas - Aplicação React
 
 Uma aplicação React moderna e responsiva para calcular áreas de diferentes formas geométricas com visualização gráfica em tempo real.
